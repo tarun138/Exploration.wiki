@@ -6,5 +6,10 @@
 || |Jump wires|
 || |A  100uF capacitor|
 ||
-|2.| |Arduino| |3D printed or laser-cut acrylic frames| |
+|2.| |Arduino| |3D printed or laser-cut acrylic frames| |The mechanism or principle applied in a duel useless machine is essentially a feedback loop, where the output of the system feeds back into the input, causing the system to repeat the same action over and over again. In this case, the movement of the machine activates the second switch, which in turn re-activates the machine, creating a loop that continues until the machine is switched off or runs out of power.| |https://youtu.be/UkgoSOSGrx4  |
+|| |Connecting wires| |DC Motors|
+|| |Power source| |Gears or pulleys|
+|| || |Switches|
+|| || |Arms or levers|
+
 
